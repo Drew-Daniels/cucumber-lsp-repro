@@ -31,7 +31,7 @@
   },
   "homepage": "https://github.com/hdorgeval/cucumber7-ts-starter#readme",
   "dependencies": {
-    "@cucumber/cucumber": "^7.0.0",
+    "@cucumber/cucumber": "^8.0.0",
     "@cucumber/html-formatter": "11.0.4",
     "@cucumber/pretty-formatter": "1.0.0-alpha.0",
     "@types/expect": "24.3.0",
@@ -50,6 +50,7 @@
     "eslint-config-prettier": "7.1.0",
     "eslint-plugin-import": "2.22.1",
     "eslint-plugin-prettier": "3.3.1",
-    "prettier": "2.2.1"
+    "prettier": "2.2.1",
+    "ts-node": "10.9.2"
   }
 }
