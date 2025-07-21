@@ -31,7 +31,7 @@
   },
   "homepage": "https://github.com/hdorgeval/cucumber7-ts-starter#readme",
   "dependencies": {
-    "@cucumber/cucumber": "^9.0.0",
+    "@cucumber/cucumber": "^10.0.0",
     "@cucumber/html-formatter": "11.0.4",
     "@cucumber/pretty-formatter": "1.0.0-alpha.0",
     "@types/expect": "24.3.0",
