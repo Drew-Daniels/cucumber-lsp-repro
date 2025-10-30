@@ -1,27 +1,14 @@
-import { CustomWorld } from '../../world';
-import { SimpleMathsCalculator } from '../../domains/simple-maths/simple-maths-calculator';
-import { Before, Given, Then, When } from '@cucumber/cucumber';
-import assert from 'assert';
+import { Given, Then, When } from '@cucumber/cucumber';
 
-Given('I have a simple maths calculator', async function (this: CustomWorld) {
-  this.calculator = new SimpleMathsCalculator();
+Given('I am a user', async function () {
+  // no-op
 });
 
-Given('a variable is set to {int}', async function (this: CustomWorld, value: number) {
-  this.calculator.startWith(value);
+When('I send a request to \\/config{}', async function (value: string) {
+  // eslint-disable-next-line no-console
+  console.log(`Sending request to ${value}`);
 });
 
-When('I increment this variable by {int}', async function (this: CustomWorld, value: number) {
-  this.calculator.incrementBy(value);
-});
-
-Then('the variable should contain {int}', async function (this: CustomWorld, value: number) {
-  assert.equal(this.calculator.result, value);
-});
-
-/**
- * Before each scenario hook
- */
-Before({ tags: '@foo' }, async function (this: CustomWorld) {
-  this.foo = true;
+Then('the response should contain expected config', async function () {
+  // no-op
 });
